@@ -1,0 +1,24 @@
+# Environment variables and secrets
+.env
+*.env
+*.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Maven / Java build artifacts (if not already ignored inside rest-translator)
+rest-translator/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Chrome extension packaging / temp files (if any)
+*.crx
+*.pem
+*.zip
