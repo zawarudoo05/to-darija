@@ -41,7 +41,7 @@ mvn spring-boot:run
 - The API runs on `http://localhost:8080` 
 
 ### 2. Chrome Extension
-- Open chrome and go to <chrome://extensions> 
+- Open chrome and go to `chrome://extensions` 
 - Enable developer mode
 - Click Load unpacked and select the folder containing `manifest.json`.
 That's it!
