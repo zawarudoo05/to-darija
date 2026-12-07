@@ -30,7 +30,7 @@ The project has two parts that communicate locally over HTTP:
 
 ### 1. Backend (Spring Boot)
 - Ensure Java 25 and Maven are installed.
-- Create a `.env` file in the backend working directory containing your API key:
+- Create a `.env` file in the [backend ](./rest-translator/)working directory  containing your API key:
 ```env
 GOOGLE_API_KEY=your_api_key_here
 ```
